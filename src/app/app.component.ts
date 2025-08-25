@@ -41,7 +41,7 @@ export class AppComponent implements OnInit, AfterViewInit {
 		this.canvas = new Canvas(this.fractalCanvas.nativeElement, {
 			width: width,
 			height: height,
-			backgroundColor: '#000000',
+			backgroundColor: 'yellow',
 			selection: false,
 			preserveObjectStacking: true,
 			isDrawingMode: true,
